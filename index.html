@@ -21,9 +21,10 @@ button {
 
 <script>
 function playMsg(){
-    let u = new SpeechSynthesisUtterance("叮咚！請不要在考試中使用手機。");
+    let u = new SpeechSynthesisUtterance("叮咚叮咚叮咚！請不要在考試中使用手機。");
+    u.volume = 1.0; // 最大音量
+    u.rate = 1.0;   // 語速，可調整快慢
     speechSynthesis.speak(u);
-}
-</script>
+}</script>
 </body>
 </html>
