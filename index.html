@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>查看答案</title>
+<style>
+body { font-family: sans-serif; text-align: center; margin-top: 60px; }
+button {
+  font-size: 26px;
+  padding: 20px 50px;
+  border: none;
+  border-radius: 12px;
+  background-color: #4CAF50;
+  color: white;
+}
+</style>
+</head>
+<body>
+<h2>按下按鈕查看答案</h2>
+<button onclick="playMsg()">查看答案</button>
+
+<script>
+function playMsg(){
+    let u = new SpeechSynthesisUtterance("叮咚！請不要在考試中使用手機。");
+    speechSynthesis.speak(u);
+}
+</script>
+</body>
+</html>
